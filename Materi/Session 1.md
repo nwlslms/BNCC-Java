@@ -3,7 +3,7 @@
 > Review
 
 > Main Course
-- [ ] Java Programming Language: Introduction
+- [x] Java Programming Language: Introduction
     *Write Once, Run Everywhere*
     - Java merupakan bahasa pemrograman yang ditemukan oleh **James Gosling**.
     - Merupakan pengembangan dari C dan C++.
@@ -12,17 +12,17 @@
     - C++/Java/Python: Class dan Object
     - Proses Java: Code (.java) -> Compiling bytecode (.class) -> Execute (Java Virtual Machine)
 
-- [ ] Installing JDK & IDE
+- [x] Installing JDK & IDE
     - [Java 27](https://www.oracle.com/java/technologies/downloads/)
     - [Eclipse](https://www.eclipse.org/)
 
-- [ ] File Structure
+- [x] File Structure
     - Project
         File tempat kita menyimpan projek Java.
     - Class
         File tempat kita menulis code.
 
-- [ ] Data Types
+- [x] Data Types
     > Jenis data yang disimpan.
     - Primitive
         |Primitive|Wrapper|Rentang|Bit|
@@ -64,7 +64,7 @@
             float A = 9.8;
             int B = (int) A; // 9
             ```
-- [ ] Variable
+- [x] Variable
     > Nama suatu penyimpan data.
     - Tidak boleh spasi.
     - Diawali alphabet.
@@ -78,7 +78,7 @@
     - Global & Local Variable
         Hak akses penggunaan variabel.
 
-- [ ] I/O
+- [x] I/O
     ```java.util.*;```
     - Input
         ```java
@@ -97,7 +97,7 @@
         System.out.print(); //Text
         System.out.printf(); //Output format C
         ```
-- [ ] Operator
+- [x] Operator
     - Arithmetic
         ```java
         total = A + B; // Penjumlahan
@@ -143,7 +143,7 @@
         hasil *= b; // hasil = hasil * b;
         hasil %= b; // hasil = hasil % b;
         ```
-- [ ] Selection
+- [x] Selection
     > Struktur cabang alternatif pemrograman
     - If condition
         ```java
@@ -203,7 +203,7 @@
                 break;
         }
         ```
-- [ ] Repetition
+- [x] Repetition
     > Konsep proses perulangan dalam pemrograman
     - For loop
         ```java
@@ -211,7 +211,7 @@
             statement;
         }
 
-        String[] nama = ["A", "B", "C"];
+        String[] nama = {"A", "B", "C"};
         for(String i : nama) {
             System.out.println(i);
         }
@@ -232,5 +232,29 @@
             increment/decrement;
         }
         ```
-        
+- [x] Review
+    - Menghitung nilai rata-rata
+        - Input Nama
+        - Jumlah nilai yang diinput
+        - Input semua nilainya
+        - Tampilkan rata-rata
+        ```java
+        import java.util.*;
+        public class Average {
+            static Scanner sc = new Scanner(System.in);
+            public static void main(String[] args) {
+                // TODO Auto-generated method stub
+                String nama = sc.nextLine();
+                System.out.print("Masukkan jumlah nilai yang ingin dimasukkan: ");
+                int n = sc.nextInt();
+                float total = 0;
+                for(int i = 0; i < n; i++) {
+                    System.out.print("Nilai ke-" + (i+1) + ": ");
+                    float nilai = sc.nextFloat();
+                    total += nilai;
+                }
+                System.out.println("Rata-rata " + n + " nilai " + nama + " adalah: " + (total / n));
+            }
+        }
+        ```
 > Next Session
